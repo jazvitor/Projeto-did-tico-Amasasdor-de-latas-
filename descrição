@@ -1,0 +1,52 @@
+ESCOLA SENAI MÁRCIO BAGUEIRA LEAL – 604
+Projeto Didático: “Amassador de Latas”
+
+Desenvolvido em 2025 – Curso Técnico em Eletroeletrônica
+
+Integrantes
+
+Arthur
+
+Isabela
+
+Iasmin
+
+Gabriela
+
+Manuela
+
+Vitor Hugo
+
+Professores Orientadores
+
+Mateus
+
+Leandro
+
+Alexandre
+
+Gislaine
+
+Descrição do Projeto
+
+Este projeto didático foi desenvolvido para apoiar o processo de aprendizagem dos cursos técnicos CAI e FIC, com foco em aplicações práticas no laboratório de CLP.
+A maquete foi projetada seguindo princípios de segurança alinhados à NR-12 e utiliza tensão de segurança de 24 Vcc.
+
+Dispositivos de Segurança Instalados
+
+Chave seccionadora com bloqueio
+
+Botão de emergência (1 unidade)
+
+Relé de emergência
+
+Dois sensores magnéticos para portas
+
+Observação Importante
+
+Para que este projeto seja utilizado fora do ambiente do laboratório (como cantina ou eventos), será necessário obter um laudo com certificação NR-12.
+Esse processo será realizado em etapas futuras.
+
+Parte Técnica
+
+Diagrama elétrico:
